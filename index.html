@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RC-SAMURAI — мастерская по ремонту радиоуправляемых моделей и микроэлектроники в Санкт-Петербурге.">
+  <title>RC-SAMURAI — Ремонт электроники и RC-моделей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <span class="logo__icon">⚡</span>
+        <span class="logo__text">RC-SAMURAI</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link active">Главная</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#gallery" class="nav__link">Галерея</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__blobs">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+    </div>
+    <div class="container hero__inner">
+      <p class="hero__label">мастерская · санкт-петербург</p>
+      <h1 class="hero__title">
+        Ремонт <span class="accent">RC-моделей</span><br>
+        и <span class="accent-2">микроэлектроники</span>
+      </h1>
+      <p class="hero__subtitle">
+        Быстрый ремонт за 1-2 дня и честные цены. Каждый пятый ремонт — по стоимости запчастей, а для постоянных клиентов скидка 10%. Гарантия 30 дней.
+      </p>
+      <div class="hero__actions">
+        <a href="#services" class="btn btn--primary">Наши услуги</a>
+        <a href="#contacts" class="btn btn--ghost">Оставить заявку</a>
+      </div>
+      <div class="hero__meta">
+        <div><strong>8+</strong><span>лет опыта</span></div>
+        <div><strong>1-2</strong><span>дня на ремонт</span></div>
+        <div><strong>30</strong><span>дней гарантии</span></div>
+      </div>
+    </div>
+    <div class="hero__scroll">листайте вниз ↓</div>
+  </section>
+
+  <!-- ===== УСЛУГИ (ВКЛАДКИ) ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">01 — направления</span>
+        <h2 class="section__title">Что мы делаем</h2>
+        <p class="section__desc">Профессионально работаем в двух направлениях: от радиоуправляемых моделей до сложных электронных проектов.</p>
+      </div>
+
+      <div class="tabs reveal">
+        <div class="tabs__buttons">
+          <button class="tab-btn active" data-tab="rc">RC-Модели</button>
+          <button class="tab-btn" data-tab="electronics">Электроника</button>
+          <button class="tab-btn" data-tab="dev">Разработка</button>
+        </div>
+
+        <div class="tabs__panels">
+          <div class="tab-panel active" data-panel="rc">
+            <div class="menu-item"><div><h4>Ремонт ДВС</h4><p>бензиновые и нитрометановые двигатели</p></div><span>от 1500 ₽</span></div>
+            <div class="menu-item"><div><h4>Тюнинг и доработка</h4><p>улучшение характеристик любой сложности</p></div><span>по договоренности</span></div>
+            <div class="menu-item"><div><h4>3D-печать запчастей</h4><p>моделирование и изготовление деталей</p></div><span>от 500 ₽</span></div>
+            <div class="menu-item"><div><h4>Тестовая обкатка</h4><p>по видео или в вашем присутствии</p></div><span>от 500 ₽</span></div>
+            <div class="menu-item"><div><h4>Помощь в покупке</h4><p>выезд для проверки Б/У моделей</p></div><span>от 1000 ₽</span></div>
+          </div>
+
+          <div class="tab-panel" data-panel="electronics">
+            <div class="menu-item"><div><h4>Диагностика</h4><p>бесплатно перед планируемым ремонтом</p></div><span>0 ₽</span></div>
+            <div class="menu-item"><div><h4>Ремонт микроэлектроники</h4><p>замена компонентов, пайка BGA</p></div><span>от 1000 ₽</span></div>
+            <div class="menu-item"><div><h4>Поиск и заказ запчастей</h4><p>берем на себя все заботы по доставке</p></div><span>по стоимости</span></div>
+            <div class="menu-item"><div><h4>Фото- и видеоотчеты</h4><p>ежедневно в процессе ремонта</p></div><span>включено</span></div>
+          </div>
+
+          <div class="tab-panel" data-panel="dev">
+            <div class="menu-item"><div><h4>Разработка на ESP32</h4><p>умные устройства и IoT-проекты</p></div><span>от 3000 ₽</span></div>
+            <div class="menu-item"><div><h4>Meshtastic</h4><p>настройка и сборка сетей</p></div><span>от 2000 ₽</span></div>
+            <div class="menu-item"><div><h4>Arduino проекты</h4><p>любой сложности под ваши задачи</p></div><span>от 2500 ₽</span></div>
+            <div class="menu-item"><div><h4>Разработка устройств</h4><p>от идеи до готового прототипа</p></div><span>по договоренности</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== О НАС ===== -->
+  <section class="section section--dark" id="about">
+    <div class="container about">
+      <div class="about__media reveal">
+        <!-- Локальное фото в корне проекта -->
+        <img src="about.jpg" alt="Мастерская RC-SAMURAI - процесс пайки">
+        <div class="about__badge">с 2016 года</div>
+      </div>
+      <div class="about__content reveal">
+        <span class="section__tag">02 — о нас</span>
+        <h2 class="section__title">Мастерская RC-SAMURAI</h2>
+        <p>
+          Уже 8 лет мы одинаково профессионально работаем в двух направлениях: ремонт, обслуживание и тюнинг радиоуправляемых моделей любой сложности, а также ремонт радиоэлектроники и разработка устройств.
+        </p>
+        <p>
+          Наши мастера — квалифицированные специалисты в области микроэлектроники и программирования, а также опытные радиомоделисты. Мы работаем с любыми моделями в любом масштабе, включая двигатели внутреннего сгорания (бензиновые и нитрометановые).
+        </p>
+        <p>
+          Ремонтируем микроэлектронику любой сложности и создаем проекты на программируемых микроконтроллерах (Arduino, Espressif). В процессе ремонта ежедневно высылаем клиентам фото- и видеоотчеты. Никаких «случайных» доплат и сюрпризов.
+        </p>
+        <div class="about__stats">
+          <div><strong>100%</strong><span>честные цены</span></div>
+          <div><strong>СДЕК</strong><span>и Яндекс.Доставка</span></div>
+          <div><strong>8:00-23:00</strong><span>ежедневно</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ГАЛЕРЕЯ ===== -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__tag">03 — галерея</span>
+        <h2 class="section__title">Наш рабочий процесс</h2>
+        <p class="section__desc">Современное оборудование, паяльные станции и любимое дело, которому мы отдаемся на 100%.</p>
+      </div>
+
+      <div class="gallery reveal">
+        <figure class="gallery__item">
+          <img src="gallery1.jpg" alt="Радиоуправляемая модель">
+          <figcaption>ремонт RC-моделей</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="gallery2.jpg" alt="Микроэлектроника">
+          <figcaption>пайка и микроэлектроника</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="gallery3.jpg" alt="Платы и чипы">
+          <figcaption>диагностика плат</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="gallery4.jpg" alt="Разработка на микроконтроллерах">
+          <figcaption>разработка устройств</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== КОНТАКТЫ ===== -->
+  <section class="section section--dark" id="contacts">
+    <div class="container contacts">
+      <div class="contacts__info reveal">
+        <span class="section__tag">04 — контакты</span>
+        <h2 class="section__title">Свяжитесь с нами</h2>
+        <p>Принимаем заказы на дому, в метро или через доставку из любых городов России и Беларуси.</p>
+
+        <ul class="contacts__list">
+          <li>
+            <span class="contacts__label">Адрес</span>
+            <span>г. Санкт-Петербург, ул. Шишкина, д. 146</span>
+          </li>
+          <li>
+            <span class="contacts__label">Телефон</span>
+            <a href="tel:+79313755985">+7 (931) 375-59-85</a>
+          </li>
+          <li>
+            <span class="contacts__label">Email</span>
+            <a href="mailto:vasilev.valeriy.15@mail.ru">vasilev.valeriy.15@mail.ru</a>
+          </li>
+          <li>
+            <span class="contacts__label">Часы работы</span>
+            <span>ежедневно, 8:00 — 23:00</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="form reveal" id="contactForm" novalidate>
+        <h3 class="form__title">Оставить заявку</h3>
+
+        <label class="form__field">
+          <span>Имя</span>
+          <input type="text" name="name" placeholder="Как к вам обращаться?" required>
+        </label>
+
+        <label class="form__field">
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label class="form__field">
+          <span>Сообщение</span>
+          <textarea name="message" rows="4" placeholder="Опишите поломку или задачу..." required></textarea>
+        </label>
+
+        <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+        <p class="form__status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== ФУТЕР ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon">⚡</span>
+        <span>RC-SAMURAI</span>
+      </div>
+
+      <div class="footer__socials">
+        <!-- VK -->
+        <a href="https://vk.ru/vasilev_v_2008" target="_blank" rel="noopener" class="social" aria-label="VK">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M13.16 18c-6.05 0-9.66-4.18-9.8-11.12h3.06c.1 5.1 2.44 7.27 4.24 7.7V6.88h2.9v4.35c1.78-.19 3.62-2.19 4.24-4.35h2.88a8.5 8.5 0 0 1-3.83 5.5 8.7 8.7 0 0 1 4.42 5.62h-3.17c-.63-1.94-2.31-3.45-4.54-3.67V18h-.4Z"/>
+          </svg>
+          <span>VK</span>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/rcsamurai_official" target="_blank" rel="noopener" class="social" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+            <path d="M21.9 4.3 18.7 19.4c-.24 1.06-.87 1.32-1.76.82l-4.86-3.58-2.35 2.26c-.26.26-.48.48-.98.48l.35-4.96 9.02-8.15c.4-.35-.08-.55-.6-.2L5.4 13.4l-4.8-1.5c-1.04-.33-1.06-1.04.22-1.54L20.46 2.8c.87-.32 1.63.2 1.44 1.5Z"/>
+          </svg>
+          <span>Telegram</span>
+        </a>
+      </div>
+
+      <div class="footer__copy">
+        © <span id="year"></span> RC-SAMURAI. Все права защищены.
+        <span class="footer__author">Выполнил: Васильев В. · Группа 2643</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
